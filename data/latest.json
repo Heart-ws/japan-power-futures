@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T00:59:44",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-13T23:56:17",
   "spec_indicators": [
     "系统价格(日均)",
     "日环比",
@@ -9,26 +9,26 @@
     "日内峰谷价差"
   ],
   "metrics": {
-    "latest_price": 21.6,
-    "change_pct": 10.43,
-    "volume": 978517.9,
-    "tokyo_price": 25.89,
-    "spread": 15.14,
-    "peak": 27.0,
-    "trough": 11.86,
-    "sell_bid_mwh": 1680806.5,
-    "buy_bid_mwh": 1228242.6
+    "latest_price": 24.72,
+    "change_pct": 14.44,
+    "volume": 1144153.6,
+    "tokyo_price": 31.57,
+    "spread": 23.59,
+    "peak": 35.0,
+    "trough": 11.41,
+    "sell_bid_mwh": 1665427.0,
+    "buy_bid_mwh": 1459162.1
   },
   "area_avg": {
-    "hokkaido": 23.82,
-    "tohoku": 20.52,
-    "tokyo": 25.89,
-    "chubu": 22.95,
-    "hokuriku": 17.77,
-    "kansai": 17.77,
-    "chugoku": 14.0,
-    "shikoku": 13.79,
-    "kyushu": 14.0
+    "hokkaido": 33.43,
+    "tohoku": 31.57,
+    "tokyo": 31.57,
+    "chubu": 26.69,
+    "hokuriku": 19.99,
+    "kansai": 19.99,
+    "chugoku": 12.8,
+    "shikoku": 12.45,
+    "kyushu": 12.8
   },
   "area_labels": {
     "hokkaido": "北海道",
@@ -48,7 +48,7 @@
     "jepx": {
       "url": "https://www.jepx.jp/market/excel/spot_{fy}.csv",
       "slots": 48,
-      "sys_avg": 21.6
+      "sys_avg": 24.72
     }
   }
 }
